@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-23T10:43:59+00:00",
+  "updated_at": "2026-11-30T11:33:11+00:00",
   "data_period": "国交省申告を加工した公開集計（原典リンク参照）。対象期間・分類方法は各出典による。オンライン見出しは別指標。",
   "vehicles": [
     {
@@ -261,6 +261,24 @@
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KLUpZV2pOY2pPVlJzNXZZS25jMUdVX2VrSFpoN3RNQ2wwT19VdG90U1ZnVFVONnc0em1JU0lqNnhkRHZDeThQYzd4cktNS0hLVUhuZHZTdHFRSWVGVG5tU3l3?oc=5",
           "kind": "news_rss",
           "published_at": "2018-10-07"
+        }
+      ],
+      "source_note": "ニュースRSS見出しの収録のみ。国交省報告の順位ではありません。"
+    },
+    {
+      "make": "ホンダ",
+      "model": "N-BOX",
+      "code": "JF3",
+      "label": "JF3",
+      "report_groups": [],
+      "supplemental": [],
+      "web_mentions": [
+        {
+          "category": "その他",
+          "title": "ホンダ JF3 N-BOXカスタム 持ち込み 14インチ タイヤ交換 香川県 観音寺市 サムライモータース HONDA Nボックスカスタム ブリジストン BRIDGESTONE ニューノ NEWNO 155/65R14 持ち込みタイヤ交換 - goo-net.com",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yZWRhT2Y2aWVLWTF5SV9wY0NlR2pzNzhwTVUzbUlTTkdNOWo3UmVUZTdnM2Y2NzQ2Ulg2SGxVZXQ4NjRoNVgwMzI4VTZ1RENiNzFWaXpfZWlnQlRQcXpQT1ZRdw?oc=5",
+          "kind": "news_rss",
+          "published_at": "2026-11-27"
         }
       ],
       "source_note": "ニュースRSS見出しの収録のみ。国交省報告の順位ではありません。"
