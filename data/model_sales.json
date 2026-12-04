@@ -1,103 +1,103 @@
 {
-  "month": "2026-10",
-  "release_type": "final",
-  "source_url": "https://www.zenkeijikyo.or.jp/statistics/tushokaku-14302",
+  "month": "2026-11",
+  "release_type": "preliminary",
+  "source_url": "https://www.zenkeijikyo.or.jp/statistics/tushosoku",
   "models": [
     {
       "make": "ホンダ",
       "model": "Ｎ-ＢＯＸ",
-      "units": 14832,
-      "yoy_pct": 116.0
+      "units": 13460,
+      "yoy_pct": 83.1
     },
     {
       "make": "スズキ",
       "model": "スペーシア",
-      "units": 13474,
-      "yoy_pct": 93.4
-    },
-    {
-      "make": "ダイハツ",
-      "model": "タント",
-      "units": 12361,
-      "yoy_pct": 86.8
+      "units": 12813,
+      "yoy_pct": 99.3
     },
     {
       "make": "ダイハツ",
       "model": "ムーヴ",
-      "units": 11713,
-      "yoy_pct": 73.1
+      "units": 11547,
+      "yoy_pct": 105.4
+    },
+    {
+      "make": "ダイハツ",
+      "model": "タント",
+      "units": 11341,
+      "yoy_pct": 119.1
     },
     {
       "make": "スズキ",
       "model": "ハスラー",
-      "units": 7201,
-      "yoy_pct": 101.4
+      "units": 6576,
+      "yoy_pct": 98.7
     },
     {
       "make": "日産",
       "model": "ルークス",
-      "units": 5663,
-      "yoy_pct": 104.6
+      "units": 5216,
+      "yoy_pct": 67.4
     },
     {
       "make": "ダイハツ",
       "model": "ミラ",
-      "units": 5160,
-      "yoy_pct": 93.2
+      "units": 5182,
+      "yoy_pct": 114.6
     },
     {
       "make": "ダイハツ",
       "model": "タフト",
-      "units": 4322,
-      "yoy_pct": 88.0
-    },
-    {
-      "make": "スズキ",
-      "model": "ワゴンＲ",
-      "units": 4227,
-      "yoy_pct": 68.9
+      "units": 4051,
+      "yoy_pct": 124.8
     },
     {
       "make": "三菱",
       "model": "デリカミニ／ｅＫ",
-      "units": 3877,
-      "yoy_pct": 105.1
+      "units": 3678,
+      "yoy_pct": 57.7
+    },
+    {
+      "make": "スズキ",
+      "model": "ワゴンＲ",
+      "units": 3640,
+      "yoy_pct": 67.9
     },
     {
       "make": "スズキ",
       "model": "アルト",
-      "units": 3700,
-      "yoy_pct": 81.7
+      "units": 3334,
+      "yoy_pct": 84.0
     },
     {
       "make": "スズキ",
       "model": "ジムニー",
-      "units": 2824,
-      "yoy_pct": 76.0
+      "units": 2540,
+      "yoy_pct": 51.1
+    },
+    {
+      "make": "スズキ",
+      "model": "ｅＳＫＹ",
+      "units": 2522,
+      "yoy_pct": null
     },
     {
       "make": "日産",
       "model": "デイズ",
-      "units": 2370,
-      "yoy_pct": 79.8
+      "units": 2485,
+      "yoy_pct": 86.0
     },
     {
       "make": "スズキ",
       "model": "エブリイワゴン",
-      "units": 2018,
-      "yoy_pct": 108.1
-    },
-    {
-      "make": "ホンダ",
-      "model": "Ｎ-ＯＮＥ",
-      "units": 1435,
-      "yoy_pct": 51.0
+      "units": 2090,
+      "yoy_pct": 134.8
     }
   ],
   "schema_version": 1,
   "dataset": "Japan mini vehicle NEW-CAR passenger nameplate ranking",
   "source_name": "Japan Mini Vehicles Association (Zenkeijikyo)",
-  "checked_at_utc": "2026-12-03T04:20:51.787324+00:00",
+  "checked_at_utc": "2026-12-04T02:30:59.668534+00:00",
   "scope": "top 15 light passenger nameplates; excludes other vehicle classes",
   "caution": "NEW registrations, not used car sales, auction prices, model years or grades. Not a direct demand or price proxy."
 }
