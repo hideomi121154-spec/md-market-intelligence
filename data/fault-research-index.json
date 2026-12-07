@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T11:33:11+00:00",
+  "updated_at": "2026-12-07T11:31:11+00:00",
   "data_period": "国交省申告を加工した公開集計（原典リンク参照）。対象期間・分類方法は各出典による。オンライン見出しは別指標。",
   "vehicles": [
     {
@@ -193,6 +193,13 @@
         },
         {
           "category": "その他",
+          "title": "ZVW30 プリウス タイヤホイール交換 トヨタ 香川県観音寺市 １８インチアルミ - www.goo-net.com",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BeXl6cE1KVE4yaVNBMUxNMEFKR2xCZVhsNDFJTThMc2xZaVE5dlBMNjRsc1hSWTRBTVBFT2c1RFpCMGVUbVJVMm9wZUVLaC0yQnMwU2RWS3NQR3ptaGdUS2R3?oc=5",
+          "kind": "news_rss",
+          "published_at": "2020-08-09"
+        },
+        {
+          "category": "その他",
           "title": "トヨタZVW30系プリウス ナビ故障の為新規買い替えケンウッド８インチナビＭＤＶ-Ｓ706Ｌ交換取替え作業一式 - www.goo-net.com",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DX2RoeDJYU2hqYUxjNl9RUU01UEpYVTljWFlrSzAxNTFod0RVWVl3YkZvdjdwMDJYS0RkSnN3V0tGQUJVWE1zQ05KdElBWmFNYnU1LVI4YWF6bXQzT1pCY25n?oc=5",
           "kind": "news_rss",
@@ -211,6 +218,20 @@
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04RFh3TW03ajhBME5KUFZrRTdwUkFVeHJ4aU9sSkZSRlpGQ1A0ZjEwUHNablV1VnFxcEw3OTA1aks5T0ZBWHh1S3BZdjVXSG9HU01CZXA4bGJON0pSRy1CcTln?oc=5",
           "kind": "news_rss",
           "published_at": "2019-02-28"
+        },
+        {
+          "category": "その他",
+          "title": "ZVW30 プリウス-ポジション球LED交換- - www.goo-net.com",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QNkhlS1dLbEJjb21zLTNqMHpmMVVGYmttbVJSYXFiaDhoV3VQSTFHWlFJQmZENGk0aV9YdWNZY1dVVmV0UWFpa09DNXd6cFpjVmtaU252ZXRJUGlwSFdfLQ?oc=5",
+          "kind": "news_rss",
+          "published_at": "2015-11-16"
+        },
+        {
+          "category": "その他",
+          "title": "ZVW30 プリウス ワイパーブレード交換❤＼(^o^)／❤ - www.goo-net.com",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jS1pMOHFKMEdrTDRGR3dHcjlUTUNtUXc4ZVdyWjB4Tm5xNXd6cDdUazFfRmlOU3hReEQ1UGJjU1pidjd6N1dsNEg3djluQ3JEc3MxRXJuTUVaYnZSSVFr?oc=5",
+          "kind": "news_rss",
+          "published_at": "2015-07-09"
         },
         {
           "category": "その他",
@@ -279,6 +300,13 @@
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yZWRhT2Y2aWVLWTF5SV9wY0NlR2pzNzhwTVUzbUlTTkdNOWo3UmVUZTdnM2Y2NzQ2Ulg2SGxVZXQ4NjRoNVgwMzI4VTZ1RENiNzFWaXpfZWlnQlRQcXpQT1ZRdw?oc=5",
           "kind": "news_rss",
           "published_at": "2026-11-27"
+        },
+        {
+          "category": "その他",
+          "title": "ホンダ JF3 N-BOXカスタム 持ち込み 14インチ タイヤ交換 香川県 観音寺市 サムライモータース 作業 HONDA Nボックス ブリジストン BRIDGESTONE ニューノ NEWNO 155/65R14 持ち込みタイヤ交換 - www.goo-net.com",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54RHBEUUx2NE1IdTlacjExd1MxUjBISmlJc3pIbGlILXhKOEF4U3NDbjc4a24wUzV5d2hGaHZYSS1jUGtxMDRDamJnM0xSN3Q4eExITzJ4LUZpaWJxWk9Ca2FrWQ?oc=5",
+          "kind": "news_rss",
+          "published_at": "2026-11-14"
         }
       ],
       "source_note": "ニュースRSS見出しの収録のみ。国交省報告の順位ではありません。"
