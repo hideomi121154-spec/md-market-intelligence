@@ -1,10 +1,10 @@
 {
   "source": "USS official investor relations monthly data",
   "source_url": "https://www.ussnet.co.jp/ir/library/monthly/index.html",
-  "checked_at_utc": "2026-12-06T13:57:44.927475+00:00",
-  "source_sha256": "2292101c30678898b49ece36b286fd1cbb365b53a02e9b6df09710d2ba37ebbb",
+  "checked_at_utc": "2026-12-07T16:19:43.675524+00:00",
+  "source_sha256": "dd1b7ab8a2edb0bc9cd5fdcc5d65d7e0e1c8d7442a11c963f26d13c55d90a2f7",
   "status": "monthly_aggregates_parsed",
-  "rows": 7,
-  "latest_month": "2026-10",
+  "rows": 8,
+  "latest_month": "2026-11",
   "warning": "Aggregate USS statistics; never mix with individual vehicle or retail listing prices."
 }
