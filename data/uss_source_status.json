@@ -1,7 +1,7 @@
 {
   "source": "USS official investor relations monthly data",
   "source_url": "https://www.ussnet.co.jp/ir/library/monthly/index.html",
-  "checked_at_utc": "2026-12-11T21:26:45.734221+00:00",
+  "checked_at_utc": "2026-12-12T20:08:26.160728+00:00",
   "source_sha256": "dd1b7ab8a2edb0bc9cd5fdcc5d65d7e0e1c8d7442a11c963f26d13c55d90a2f7",
   "status": "monthly_aggregates_parsed",
   "rows": 8,
