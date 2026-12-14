@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T11:31:11+00:00",
+  "updated_at": "2026-12-14T17:22:39+00:00",
   "data_period": "国交省申告を加工した公開集計（原典リンク参照）。対象期間・分類方法は各出典による。オンライン見出しは別指標。",
   "vehicles": [
     {
@@ -276,6 +276,13 @@
       "report_groups": [],
       "supplemental": [],
       "web_mentions": [
+        {
+          "category": "足回り・操舵",
+          "title": "TOYOTA AQUA NHP10 アクア ローダウン TEIN ダウンサス 交換 持ち込み サスペンション 岡山市 倉敷市 備前市 玉野市 赤磐市 南区 - www.goo-net.com",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfS0dFb0NOQlZaTENXa1JQSURTaDVPVWFJeGVRZEtVd3ItaG1pQUl0NXNGaERCNUJEdGloR1U5ejViLURnTlpFN1NPb2Rsa204RWpuOEVETThaWFFFZ1pHeEY5SQ?oc=5",
+          "kind": "news_rss",
+          "published_at": "2026-07-27"
+        },
         {
           "category": "その他",
           "title": "トヨタ アクア G's NHP10 タイヤ 交換 摩耗 広島市 安佐南区 安佐北区 八木 梅林 緑井 中島 可部 高陽 口田 落合 - goo-net.com",
