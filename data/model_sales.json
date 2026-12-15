@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
-  "release_type": "preliminary",
-  "source_url": "https://www.zenkeijikyo.or.jp/statistics/tushosoku",
+  "release_type": "final",
+  "source_url": "https://www.zenkeijikyo.or.jp/statistics/tushokaku-14393",
   "models": [
     {
       "make": "ホンダ",
@@ -36,7 +36,7 @@
     {
       "make": "日産",
       "model": "ルークス",
-      "units": 5216,
+      "units": 5217,
       "yoy_pct": 67.4
     },
     {
@@ -97,7 +97,7 @@
   "schema_version": 1,
   "dataset": "Japan mini vehicle NEW-CAR passenger nameplate ranking",
   "source_name": "Japan Mini Vehicles Association (Zenkeijikyo)",
-  "checked_at_utc": "2026-12-14T21:40:08.141307+00:00",
+  "checked_at_utc": "2026-12-15T20:51:45.306324+00:00",
   "scope": "top 15 light passenger nameplates; excludes other vehicle classes",
   "caution": "NEW registrations, not used car sales, auction prices, model years or grades. Not a direct demand or price proxy."
 }
