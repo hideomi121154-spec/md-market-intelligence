@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-16T00:46:02.049611+00:00",
+  "generated_at_utc": "2026-12-16T15:39:06.009517+00:00",
   "description": "公開許諾のあるデータのみ定期確認。手入力や端末内個人データは自動編集しない。",
   "sources": [
     {
@@ -9,12 +9,12 @@
       "file": "data/uss_monthly.json",
       "mode": "automatic",
       "cadence": "daily",
-      "state": "ok",
+      "state": "failed",
       "latest_month": "2026-11",
       "source_checked_at_utc": "2026-12-16T00:46:03.068948+00:00",
       "age_days": 0,
-      "run": "updated",
-      "message": "",
+      "run": "failed",
+      "message": "File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1405, in https_open     return self.do_open(http.client.HTTPSConnection, req,            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/opt/hoste",
       "source_url": "https://www.ussnet.co.jp/ir/library/monthly/index.html",
       "requires_setup": false
     },
@@ -26,7 +26,7 @@
       "cadence": "daily",
       "state": "ok",
       "latest_month": "2026-11",
-      "source_checked_at_utc": "2026-12-16T00:46:11.377706+00:00",
+      "source_checked_at_utc": "2026-12-16T15:39:43.329563+00:00",
       "age_days": 0,
       "run": "updated",
       "message": "",
@@ -42,7 +42,7 @@
       "state": "failed",
       "latest_month": "2026-10",
       "source_checked_at_utc": "2026-12-03T04:20:57.458804+00:00",
-      "age_days": 12,
+      "age_days": 13,
       "run": "failed",
       "message": "t-intelligence/scripts/fetch_registered_sales.py\", line 165, in <module>     main()   File \"/home/runner/work/md-market-intelligence/md-market-intelligence/scripts/fetch_registered_sales.py\", line 157, in main     raise RuntimeError('Offici",
       "source_url": "https://www.jada.or.jp/files/libs/7852/202611051104453786.pdf",
