@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T17:22:39+00:00",
+  "updated_at": "2026-12-28T09:46:45+00:00",
   "data_period": "国交省申告を加工した公開集計（原典リンク参照）。対象期間・分類方法は各出典による。オンライン見出しは別指標。",
   "vehicles": [
     {
@@ -165,6 +165,13 @@
         },
         {
           "category": "その他",
+          "title": "安心の認証工場整備 トヨタ プリウス(ZVW30) スパークプラグ交換 フロントロワブーツ交換 愛知県一宮市 岐阜市 江南市 稲沢市 名古屋市 NO.10477 - goo-net.com",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fcXFHZE1sWWxOWUloRFQ3MHNWT05iclNNV0xvczZNM1A2b1JWc3MyRXRUV3FnR25uTzU1cmVOZkFNLUpIaFdqRW0xSE0tSHlTaWtKSERBSFBpNWdxQzZLZ1F3?oc=5",
+          "kind": "news_rss",
+          "published_at": "2023-10-23"
+        },
+        {
+          "category": "その他",
           "title": "トヨタ プリウス DAA-ZVW30 マフラー交換 ストレート 爆音 カスタム ヘイストオートモービル 熊本県熊本市北区植木町舞尾645-1 - www.goo-net.com",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10SV9KaHhJaGdBWXljeUtfdGNuaWZWRmJkd1h4cE5DUlBmWXdRSmlrNnFuYUkwRU1BaUNBTTVJZmNxblZvRWtab05CWVRGVU15Z1FPMVJQZDZEWlZ1b2hLQWJB?oc=5",
           "kind": "news_rss",
@@ -183,6 +190,13 @@
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ESUx1VWtyRk1kcDVSakdPdXBod044djBxZF9xX1RmejlfMDhRLWtBRVVmbFhSZDVyN0NMdmkxaG8zTF9QQzRaYnVzTEEzYkNDMWY0NUo2dlBMZFN2RlRHMGxn?oc=5",
           "kind": "news_rss",
           "published_at": "2022-09-15"
+        },
+        {
+          "category": "その他",
+          "title": "トヨタ プリウス ZVW30 左ロッカーパネルモール交換 左リアドア磨き - goo-net.com",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96Q3VLWXNWWnJXWmREWkEwMWdDenBlbXpiaE9HX01ZVGZlWThxT3JBNzM0SWRJZ2lwZ1dQNGR4bEVRanJOTEl2TjQ0MzBvU3FJSl9uYnUxdkJ3cEtxYWZBZmp3?oc=5",
+          "kind": "news_rss",
+          "published_at": "2022-08-22"
         },
         {
           "category": "その他",
